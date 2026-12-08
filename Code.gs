@@ -24,7 +24,7 @@ const STATUS_LIST = ['รอดำเนินการ', 'กำลังซ่
 const PRIORITY_LIST = ['ต่ำ', 'ปานกลาง', 'สูง', 'เร่งด่วน'];
 
 // พื้นที่ของผู้แจ้ง — ใช้เป็นตัวเลือก "แผนก/หน่วยงาน" ในฟอร์ม (ตามที่ RNSA กำหนด)
-const DEPARTMENT_LIST = ['BMA-West 1', 'BMA-West 2', 'BMA-East 1', 'BMA-East 2', 'BMA-East 3'];
+const DEPARTMENT_LIST = ['BMA-West 1', 'BMA-West 2', 'BMA-East 1', 'BMA-East 2', 'BMA-East 3', 'CNO'];
 
 // รายชื่อสถานที่ (รหัสสาขา/หน่วยงาน) — แก้เพิ่ม/ลบได้ในชีท "Locations" ไม่ต้องแก้โค้ด
 const LOCATION_LIST = [
